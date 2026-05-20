@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en"
+data-bs-theme="light">
+<head>
+    <!-- ========== git add .
+    git commit -m "commit"
+    git push ========== -->
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Maldonada</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://jsdelivr.net" rel="stylesheet">
+    <link rel="stylesheet" href="https://jsdelivr.net" />
+</head>
+<body class="d-flex flex-column min-vh-100">
+    <!-- Contenido principal -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+    
+        <div class="container-fluid">
+            <ul class="nav-item gap-4" style="color: #e67e22 !important; letter-spacing: 1px; font-size: 1.5rem;">
+                    La Maldonada
+            </ul>
+            <ul class="navbar-nav ms ms-auto">
+                <li class="nav-item gap-4">
+                    <a class="nav-link" href="index.html"><p style="color: #dbb492 !important; letter-spacing: 1px; font-size: 1.5rem;">MENÚ</p></a>
+                </li>   
+                <li class="nav-item gap-2">
+                    <a class="nav-link" href="locales.html"><p style="color: #dbb492 !important; letter-spacing: 1px; font-size: 1.5rem;">LOCALES</p></a>
+                </li>   
+                <li class="nav-item gap-2">
+                    <a class="nav-link" href="workwus.html"><p style="color: #dbb492 !important; letter-spacing: 1px; font-size: 1.5rem;">TRABAJA CON NOSOTROS</p></a>
+                </li>   
+                <li class="nav-item gap-2">
+                    <a class="nav-link" href="contact.html"><p style="color: #dbb492 !important; letter-spacing: 1px; font-size: 1.5rem;">CONTACTO</p></a>
+                </li> 
+            </ul>
+            
+            <ul class="navbar-nav ms-auto">
+                <div class="row">
+                    <div class="col-12 col-md-4">
+                        <!-- Se añade ul con d-flex, alineación al centro y eliminación de viñetas -->
+                        <ul class="d-flex align-items-center list-unstyled gap-3 mb-0">
+            
+                            <li class="nav-item">
+                                <a href="carrito.html" class="nav-link position-relative">
+                                    <img src="image/icarrito2.png" alt="Carrito" width="40" height="40" class="rounded-circle">
+                                    <span id="badge-carrito" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger d-none">
+                                        0
+                                    </span>
+                                </a>
+                            </li>
+            
+                            <li class="nav-item">
+                                <a href="profile.html" class="nav-link">
+                                    <img src="image/fotoperfilej1.jpg" alt="Perfil" width="40" height="40" class="rounded-circle">
+                                    
+                                </a>
+                            </li>
+            
+                            <li class="nav-item">
+                                <a class="nav-link" href="signup.html">
+                                    <p class="text-success text-nowrap mb-0" style="color: #dbb492 !important; letter-spacing: 1px; font-size: 1.5rem;">
+                                        INICIO DE SESIÓN
+                                    </p>
+                                </a>
+                            </li>
+            
+                        </ul>
+                    </div>
+                </div>         
+            </ul>
+        </div>  
+    </nav>    
+    
+
+    
+    
+        <!-- CAROUSEL PROMOS DESTACADAS -->
+    <div class="jumbotron bg-light">
+        <div class="p-5 mb-4 bg-light">
+            <!-- Encabezado del Carrusel: Título y Controles alineados -->
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <!-- Título en naranja y mayúsculas -->
+                <h2 class="text-warning fw-bold m-0" style="color: #e67e22 !important; letter-spacing: 1px; font-size: 1.5rem;">
+                    PROMOS DESTACADAS
+                </h2>
+        
+                <!-- Controles: Flechas y enlace "Ver Todas" -->
+                <div class="d-flex align-items-center gap-3">
+                    <!-- Flechas de navegación (puedes usar iconos de Bootstrap o texto) -->
+                    <div class="d-flex gap-2">
+                        <button class="btn btn-link p-0 text-secondary text-decoration-none fs-4 fw-light"
+                            type="button">&lt;</button>
+                        <button class="btn btn-link p-0 text-secondary text-decoration-none fs-4 fw-light"
+                            type="button">&gt;</button>
+                    </div>
+                    <!-- Enlace Ver Todas en dorado/amarillo -->
+                    <a href="#" class="text-warning text-decoration-none fw-bold small" style="color: #f1c40f !important;">
+                        Ver Todas
+                    </a>
+                </div>
+            </div>
+        
+            <!-- Contenedor del Carrusel (Scroller Horizontal) -->
+            <div class="d-flex overflow-auto gap-4 pb-2" style="scrollbar-width: none; -ms-overflow-style: none;">
+        
+                <!-- Tarjeta 1 (Simétrica y con esquinas redondeadas en las imágenes) -->
+                <div class="flex-shrink-0" style="width: calc(33.333% - 16px); min-width: 180px;">
+                    <div class="card border-0 shadow-sm bg-transparent">
+                        <img src="image/pizza1.png" class="card-img-top rounded-4 w-100" alt="Promo 1"
+                            style="aspect-ratio: 4/3; object-fit: cover;">
+                    </div>
+                </div>
+        
+                <!-- Tarjeta 2 -->
+                <div class="flex-shrink-0" style="width: calc(33.333% - 16px); min-width: 180px;">
+                    <div class="card border-0 shadow-sm bg-transparent">
+                        <img src="image/pizza2.png" class="card-img-top rounded-4 w-100" alt="Promo 2"
+                            style="aspect-ratio: 4/3; object-fit: cover;">
+                    </div>
+                </div>
+        
+                <!-- Tarjeta 3 -->
+                <div class="flex-shrink-0" style="width: calc(33.333% - 16px); min-width: 180px;">
+                    <div class="card border-0 shadow-sm bg-transparent">
+                        <img src="image/pizza3.png" class="card-img-top rounded-4 w-100" alt="Promo 3"
+                            style="aspect-ratio: 4/3; object-fit: cover;">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- ========== GALERÍA DE BOTONES ========== -->
+
+    <div class="jumbotron bg-light">
+
+        <div class="p-5 mb-4 bg-light">
+            <div class="container-fluid py-5">
+                <h2 class="text-warning fw-bold m-0" style="color: #e67e22 !important; letter-spacing: 1px; font-size: 2.5rem;">
+                        EXPLORA NUESTRO MENÚ
+                </h2>
+            </div>
+                <div class="row ms ms-auto">
+                    <div class="row g-4 text-center">
+                        <div class="col-12 col-md-4">
+                            <button type="button" class="btn btn-primary fs-1 py-3 w-100 rounded-4"  style="background-color: #e67e22; color: #000000; border: none; font-size: 1.1rem;">
+                                <h2 class="text-warning fw-bold m-0" style="color: #6d3709 !important; letter-spacing: 1px; font-size: 2.5rem;">
+                                    PROMOS DESTACADAS
+                                </h2>
+                            </button>
+                        </div>
+                    
+                        <div class="col-12 col-md-4">
+                            <button type="button" class="btn btn-secondary fs-1 py-3 w-100 rounded-4" style="background-color: #e67e22; color: #000000; border: none; font-size: 1.1rem;">
+                                <h2 class="text-warning fw-bold m-0" style="color: #6d3709 !important; letter-spacing: 1px; font-size: 2.5rem;">
+                                    PROMOS DESTACADAS
+                                </h2>
+                            </button>
+                        </div>
+                    
+                        <div class="col-12 col-md-4">
+                            <button type="button" class="btn btn-success fs-1 py-3 w-100 rounded-4" style="background-color: #e67e22; color: #000000; border: none; font-size: 1.1rem;">
+                                <h2 class="text-warning fw-bold m-0" style="color: #6d3709 !important; letter-spacing: 1px; font-size: 2.5rem;">
+                                    PROMOS DESTACADAS
+                                </h2>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="row g-4 text-center">
+                        <div class="col-12 col-md-4">
+                            <button type="button" class="btn btn-primary fs-1 py-3 w-100 rounded-4" style="background-color: #e67e22; color: #000000; border: none; font-size: 1.1rem;">
+                                
+                                <h2 class="text-warning fw-bold m-0" style="color: #6d3709 !important; letter-spacing: 1px; font-size: 2.5rem;">
+                                    PROMOS DESTACADAS
+                                </h2>
+                            </button>
+                        </div>
+                    
+                        <div class="col-12 col-md-4">
+                            <button type="button" class="btn btn-secondary fs-1 py-3 w-100 rounded-4" style="background-color: #e67e22; color: #000000; border: none; font-size: 1.1rem;">
+                                <h2 class="text-warning fw-bold m-0" style="color: #6d3709 !important; letter-spacing: 1px; font-size: 2.5rem;">
+                                    PROMOS DESTACADAS
+                                </h2>
+                            </button>
+                        </div>
+                    
+                        <div class="col-12 col-md-4">
+                            <button type="button" class="btn btn-success fs-1 py-3 w-100 rounded-4" style="background-color: #e67e22; color: #000000; border: none; font-size: 1.1rem;">
+                                <h2 class="text-warning fw-bold m-0" style="color: #6d3709 !important; letter-spacing: 1px; font-size: 2.5rem;">
+                                    PROMOS DESTACADAS
+                                </h2>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- ========== FOOTER FLUIDO LA MALDONADA ========== -->
+    <footer class="footer mt-auto py-5 bg-black text-light border-top border-dark">
+        <!-- container-fluid y px-5 cubren todo el ancho con un margen interno elegante -->
+        <div class="container-fluid px-5">
+            <div class="row gy-4">
+                
+                <!-- Columna 1: Logotipo / Branding -->
+                <div class="col-12 col-md-3 text-start d-flex flex-column align-items-start justify-content-start">
+                    <!-- Aquí puedes colocar la etiqueta img con tu logo curvo -->
+                    <div class="brand-logo-container pt-2">
+                        <h3 class="fw-bold m-0" style="color: #f39c12; font-family: 'Georgia', serif; transform: rotate(-5deg); letter-spacing: 1px;">
+                            La Maldonada
+                        </h3>
+                        <p class="text-muted small m-0 italic" style="font-size: 0.75rem; color: #d35400 !important;">
+                            "Cocinamos, horneamos, servimos"
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Columna 2: AYUDA -->
+                <div class="col-12 col-md-3 text-start">
+                    <h5 class="fw-bold text-uppercase mb-3" style="color: #f39c12; font-size: 1.1rem; letter-spacing: 0.5px;">AYUDA</h5>
+                    <ul class="list-unstyled lh-base p-0 m-0">
+                        <li class="mb-2"><a href="#" class="text-decoration-none small" style="color: #f39c12; opacity: 0.85;">Preguntas frecuentes</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none small" style="color: #f39c12; opacity: 0.85;">Contacto</a></li>
+                        <li class="mb-2"><span class="small" style="color: #f39c12; opacity: 0.85;">Pide por teléfono +56 9 8888 9999</span></li>
+                    </ul>
+                </div>
+
+                <!-- Columna 3: LEGAL -->
+                <div class="col-12 col-md-3 text-start">
+                    <h5 class="fw-bold text-uppercase mb-3" style="color: #f39c12; font-size: 1.1rem; letter-spacing: 0.5px;">LEGAL</h5>
+                    <ul class="list-unstyled lh-base p-0 m-0">
+                        <li class="mb-2"><a href="#" class="text-decoration-none small" style="color: #f39c12; opacity: 0.85;">Términos y Condiciones</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none small" style="color: #f39c12; opacity: 0.85;">Política de privacidad</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none small" style="color: #f39c12; opacity: 0.85;">Código Ético</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none small" style="color: #f39c12; opacity: 0.85;">Canal Ético</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none small" style="color: #f39c12; opacity: 0.85;">Modelo de prevención del delito</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none small" style="color: #f39c12; opacity: 0.85;">Tratamientos de datos personales</a></li>
+                    </ul>
+                </div>
+
+                <!-- Columna 4: MENÚ -->
+                <div class="col-12 col-md-3 text-start">
+                    <h5 class="fw-bold text-uppercase mb-3" style="color: #f39c12; font-size: 1.1rem; letter-spacing: 0.5px;">MENÚ</h5>
+                    <ul class="list-unstyled lh-base p-0 m-0">
+                        <li class="mb-2"><a href="#" class="text-decoration-none small" style="color: #f39c12; opacity: 0.85;">Promociones</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none small" style="color: #f39c12; opacity: 0.85;">Pizzas</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none small" style="color: #f39c12; opacity: 0.85;">Acompañamientos</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none small" style="color: #f39c12; opacity: 0.85;">Bebidas</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none small" style="color: #f39c12; opacity: 0.85;">Postres</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none small" style="color: #f39c12; opacity: 0.85;">Extras</a></li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+    <!-- POP UP -->
+    <div class="modal fade" id="modalCarrito" tabindex="-1" aria-labelledby="modalCarritoLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+    
+                <!-- Encabezado del Pop-up -->
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold" id="modalCarritoLabel">🛒 Tu Pedido Actual</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+    
+                <!-- Cuerpo del Pop-up (Aquí se listan las cosas) -->
+                <div class="modal-body">
+    
+                    <!-- Ejemplo de una pizza agregada con sus extras -->
+                    <div class="pizza-en-carrito mb-3 p-3 border rounded bg-white">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <h6 class="mb-0 fw-bold">Pizza Pepperoni</h6>
+                            <span class="badge bg-secondary">1x</span>
+                        </div>
+    
+                        <!-- Apartado de adicionales -->
+                        <div class="extras-pedido mt-2 p-2 bg-light rounded">
+                            <small class="text-muted d-block mb-1 fw-bold">¿Agregar adicionales?</small>
+                            <div class="form-check form-switch">
+                                <input class="form-check-input" type="checkbox" id="popup-extra-queso">
+                                <label class="form-check-label small" for="popup-extra-queso">Extra Queso</label>
+                            </div>
+                            <div class="form-check form-switch">
+                                <input class="form-check-input" type="checkbox" id="popup-extra-borde">
+                                <label class="form-check-label small" for="popup-extra-borde">Borde de Queso</label>
+                            </div>
+                        </div>
+                    </div>
+    
+                </div>
+                
+                <!-- Pie del Pop-up con acciones -->
+                <div class="modal-footer bg-light">
+                    <div class="w-100 d-flex justify-content-between align-items-center mb-2">
+                        <span>Total estimado:</span>
+                        <strong class="fs-5 text-success">$12.500</strong>
+                    </div>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Seguir comprando</button>
+                    <button type="button" class="btn btn-warning text-white fw-bold">Proceder al pago</button>
+                </div>
+    
+            </div>
+        </div>
+    </div>
+    
+    
+</body>
+</html>
